@@ -20,6 +20,7 @@
     <script src="js/menu.js" defer></script>
     <script src="js/script.js" defer></script>
     <script src="js/contact-kaart.js" defer></script>
+    <script src="js/contact-formulier.js" defer></script>
   </head>
   <body class="bg-[#f0f5fa] text-[#0a1220] dark:bg-[#0a1220] dark:text-[#f0f5fa] print:bg-white print:text-black">
     <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-10 focus:rounded-lg focus:bg-[#f0f5fa] dark:focus:bg-[#0a1220] focus:px-3 focus:py-2">Ga naar de inhoud</a>
@@ -27,7 +28,7 @@
       <header class="print:hidden flex flex-wrap items-center justify-between gap-x-4 border-b border-[#0a1220]/15 dark:border-white/15 py-3">
         <a href="index.html" class="shrink-0 rounded-lg"><img src="images/logo-rz.png" alt="RZ, het logo van Redwan Zemouri" width="192" height="192" class="h-12 w-12 rounded-lg"></a>
         <div class="flex items-center gap-2 md:order-3">
-          <button type="button" id="modus-knop" class="inline-flex items-center gap-2 rounded-lg border border-[#0a1220]/30 px-3 py-2 font-bold hover:bg-[#0a1220]/10 dark:border-white/30 dark:hover:bg-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0 dark:hidden" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden h-5 w-5 shrink-0 dark:block" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><span id="modus-tekst">Donkere modus</span></button>
+          <button type="button" id="modus-knop" aria-label="Schakel naar donkere modus" title="Wissel tussen licht en donker" class="inline-flex items-center gap-2 rounded-lg border border-[#0a1220]/30 px-3 py-2 font-bold hover:bg-[#0a1220]/10 dark:border-white/30 dark:hover:bg-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0 dark:hidden" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden h-5 w-5 shrink-0 dark:block" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
           <button type="button" id="menu-knop" aria-expanded="false" aria-controls="hoofdmenu" class="inline-flex items-center gap-2 rounded-lg border border-[#0a1220]/30 dark:border-white/30 px-3 py-2 font-bold hover:bg-[#0a1220]/10 dark:hover:bg-white/10 md:hidden">
             <span id="icoon-open"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
             <span id="icoon-sluit" class="hidden"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
@@ -40,12 +41,12 @@
             <li class="group relative">
               <a href="portfolio.html" class="block rounded-lg px-3 py-2">Portfolio</a>
               <ul class="submenu hidden group-hover:block group-focus-within:block md:absolute md:top-full md:left-0 md:z-20 md:w-64">
-                <li><a href="proj-01.html" class="block rounded-lg px-3 py-2">Mijn portfoliowebsite</a></li>
-                <li><a href="proj-02.html" class="block rounded-lg px-3 py-2">Oefeningen webtechnologie</a></li>
-                <li><a href="proj-03.html" class="block rounded-lg px-3 py-2">Ontwerp en wireframes</a></li>
-                <li><a href="proj-04.html" class="block rounded-lg px-3 py-2">Toegankelijke pagina</a></li>
-                <li><a href="proj-05.html" class="block rounded-lg px-3 py-2">Contactformulier</a></li>
-                <li><a href="proj-06.html" class="block rounded-lg px-3 py-2">Kleur en typografie</a></li>
+                <li><a href="mijn-portfoliowebsite.html" class="block rounded-lg px-3 py-2">Mijn portfoliowebsite</a></li>
+                <li><a href="oefeningen-webtechnologie.html" class="block rounded-lg px-3 py-2">Project 2</a></li>
+                <li><a href="ontwerp-en-wireframes.html" class="block rounded-lg px-3 py-2">Project 3</a></li>
+                <li><a href="toegankelijke-pagina.html" class="block rounded-lg px-3 py-2">Project 4</a></li>
+                <li><a href="contactformulier.html" class="block rounded-lg px-3 py-2">Project 5</a></li>
+                <li><a href="kleur-en-typografie.html" class="block rounded-lg px-3 py-2">Project 6</a></li>
               </ul>
             </li>
             <li><a href="contact.html" class="block rounded-lg px-3 py-2" aria-current="page">Contact</a></li>
@@ -56,8 +57,9 @@
         <main id="inhoud" class="flex flex-col gap-6 lg:col-span-3">
           <h1 class="text-3xl font-bold tracking-tight md:text-4xl">Contact</h1>
           <p class="max-w-2xl">Heb je vragen of wil je meer weten over mijn projecten? Neem gerust contact met mij op. Ik vertel graag meer over mijn werk, interesses en wat ik momenteel aan het leren ben.</p>
-          <form name="contact" method="POST" data-netlify="true" class="flex max-w-2xl flex-col gap-4">
+          <form name="contact" method="POST" action="bedankt.html" data-netlify="true" netlify-honeypot="bot-field" class="flex max-w-2xl flex-col gap-4">
             <input type="hidden" name="form-name" value="contact">
+            <p class="hidden"><label>Niet invullen: <input name="bot-field"></label></p>
             <div class="grid grid-cols-1 gap-2 sm:grid-cols-4">
               <label for="naam">Naam:</label>
               <div class="sm:col-span-3"><input type="text" id="naam" name="naam" autocomplete="name" required class="w-full rounded-lg border border-[#0a1220]/30 dark:border-white/30 bg-[#0a1220]/5 dark:bg-white/5 px-3 py-2"></div>
@@ -71,6 +73,7 @@
               <div class="sm:col-span-3"><textarea id="bericht" name="bericht" rows="5" required class="w-full rounded-lg border border-[#0a1220]/30 dark:border-white/30 bg-[#0a1220]/5 dark:bg-white/5 px-3 py-2"></textarea></div>
             </div>
             <button type="submit" class="knop inline-flex items-center gap-2 self-start rounded-lg px-6 py-2 font-bold"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>Versturen</button>
+            <p id="formulier-status" role="status" aria-live="polite" class="max-w-2xl"></p>
           </form>
           <section class="flex flex-col gap-3">
             <h2 class="text-xl font-bold tracking-tight">Waar vind je mij?</h2>
@@ -95,7 +98,7 @@
         </aside>
       </div>
       <footer class="print:hidden flex flex-col gap-3 border-t border-[#0a1220]/15 dark:border-white/15 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">
-        <p>Student cybersecurity en webtechnologie</p>
+        <p>Student systeem- en netwerkbeheer</p>
         <p><a href="contact.html">Contact</a></p>
         <ul class="flex gap-1">
           <li><a href="#" class="inline-flex rounded-lg p-3 hover:bg-[#0a1220]/10 dark:hover:bg-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg><span class="sr-only">LinkedIn van Redwan Zemouri</span></a></li>

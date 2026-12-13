@@ -148,3 +148,43 @@ textarea:focus-visible,
     color: #000;
   }
 }
+
+/* Achtergrondafbeelding van de held: pad vanaf dit CSS-bestand */
+.hero {
+  background-image: url("../images/sfeerbeeld-1.webp");
+}
+
+/* Tekstblok op de startpagina: padding, ruimte tussen de stukken en twee kolommen op een breed scherm */
+.over-werk {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.over-werk h2 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.over-werk h3 {
+  margin-bottom: 0.5rem;
+}
+
+.over-werk-kolommen {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 48rem) {
+  .over-werk {
+    padding: 2rem;
+  }
+
+  .over-werk-kolommen {
+    grid-template-columns: 1fr 1fr;
+  }
+}

@@ -2,7 +2,6 @@
 // Let op: de namen verschillen van die in menu.js, want gewone scripts delen dezelfde globale namen.
 const htmlElement = document.documentElement;
 const modusKnop = document.getElementById("modus-knop");
-const modusTekst = document.getElementById("modus-tekst");
 
 function bewaardeKeuze() {
   try {
@@ -14,8 +13,9 @@ function bewaardeKeuze() {
 
 function zetModus(donker) {
   htmlElement.classList.toggle("dark", donker);
-  if (modusTekst) {
-    modusTekst.textContent = donker ? "Lichte modus" : "Donkere modus";
+  if (modusKnop) {
+    // Alleen een icoon in beeld: de tekst staat in het label voor schermlezers
+    modusKnop.setAttribute("aria-label", donker ? "Schakel naar lichte modus" : "Schakel naar donkere modus");
   }
 }
 
