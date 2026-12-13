@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Donker is een klasse op <html>, geen instelling van het toestel */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Laat de browser formulierelementen en scrollbalken in de juiste stand tekenen */
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
