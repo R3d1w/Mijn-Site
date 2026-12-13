@@ -1,20 +1,19 @@
-// Licht en donker: bewaarde keuze, anders de keuze van het toestel.
-// Let op: de namen verschillen van die in menu.js, want gewone scripts delen dezelfde globale namen.
+
 const htmlElement = document.documentElement;
 const modusKnop = document.getElementById("modus-knop");
 
 function bewaardeKeuze() {
   try {
-    return localStorage.getItem("modus"); // "donker", "licht" of null
+    return localStorage.getItem("modus");
   } catch (fout) {
-    return null; // opslag geblokkeerd: dan volgen we het toestel
+    return null;
   }
 }
 
 function zetModus(donker) {
   htmlElement.classList.toggle("dark", donker);
   if (modusKnop) {
-    // Alleen een icoon in beeld: de tekst staat in het label voor schermlezers
+  
     modusKnop.setAttribute("aria-label", donker ? "Schakel naar lichte modus" : "Schakel naar donkere modus");
   }
 }
@@ -35,7 +34,7 @@ if (modusKnop) {
     try {
       localStorage.setItem("modus", donker ? "donker" : "licht");
     } catch (fout) {
-      // niet bewaren lukt niet: de wissel zelf werkt wel
+      
     }
   });
 }

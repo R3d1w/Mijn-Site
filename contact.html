@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact — Redwan Zemouri</title>
-    <meta name="description" content="Neem contact op met Redwan Zemouri.">
+    <title>Contact | Redwan Zemouri</title>
+    <meta name="description" content="Neem contact op met Redwan Zemouri over zijn portfolio of projecten rond systeem- en netwerkbeheer.">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
     <link rel="icon" href="images/icon.svg" type="image/svg+xml">
     <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -16,11 +17,25 @@
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
     <script src="js/dark-mode.js" defer></script>
     <script src="js/menu.js" defer></script>
     <script src="js/script.js" defer></script>
     <script src="js/contact-kaart.js" defer></script>
     <script src="js/contact-formulier.js" defer></script>
+  
+    <link rel="canonical" href="https://redwan-zemouri.netlify.app/contact">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Redwan Zemouri | Portfolio">
+    <meta property="og:title" content="Contact | Redwan Zemouri">
+    <meta property="og:description" content="Neem contact op met Redwan Zemouri over zijn portfolio of projecten rond systeem- en netwerkbeheer.">
+    <meta property="og:url" content="https://redwan-zemouri.netlify.app/contact">
+    <meta property="og:image" content="https://redwan-zemouri.netlify.app/images/delen-1200x630.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Redwan Zemouri - portfolio student systeem- en netwerkbeheer">
+    <meta name="twitter:card" content="summary_large_image">
   </head>
   <body class="bg-[#f0f5fa] text-[#0a1220] dark:bg-[#0a1220] dark:text-[#f0f5fa] print:bg-white print:text-black">
     <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-10 focus:rounded-lg focus:bg-[#f0f5fa] dark:focus:bg-[#0a1220] focus:px-3 focus:py-2">Ga naar de inhoud</a>
@@ -55,9 +70,9 @@
       </header>
       <div class="grid grid-cols-1 gap-8 py-8 lg:grid-cols-4">
         <main id="inhoud" class="flex flex-col gap-6 lg:col-span-3">
-          <h1 class="text-3xl font-bold tracking-tight md:text-4xl">Contact</h1>
+          <h1 data-aos="fade-up" class="text-3xl font-bold tracking-tight md:text-4xl">Contact</h1>
           <p class="max-w-2xl">Heb je vragen of wil je meer weten over mijn projecten? Neem gerust contact met mij op. Ik vertel graag meer over mijn werk, interesses en wat ik momenteel aan het leren ben.</p>
-          <form name="contact" method="POST" action="bedankt.html" data-netlify="true" netlify-honeypot="bot-field" class="flex max-w-2xl flex-col gap-4">
+          <form data-aos="fade-up" name="contact" method="POST" action="bedankt.html" data-netlify="true" netlify-honeypot="bot-field" class="flex max-w-2xl flex-col gap-4">
             <input type="hidden" name="form-name" value="contact">
             <p class="hidden"><label>Niet invullen: <input name="bot-field"></label></p>
             <div class="grid grid-cols-1 gap-2 sm:grid-cols-4">
@@ -75,7 +90,7 @@
             <button type="submit" class="knop inline-flex items-center gap-2 self-start rounded-lg px-6 py-2 font-bold"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>Versturen</button>
             <p id="formulier-status" role="status" aria-live="polite" class="max-w-2xl"></p>
           </form>
-          <section class="flex flex-col gap-3">
+          <section data-aos="fade-up" class="flex flex-col gap-3">
             <h2 class="text-xl font-bold tracking-tight">Waar vind je mij?</h2>
             <div id="kaart" role="region" aria-label="Kaart met mijn locatie" class="relative z-0 h-80 max-w-2xl rounded-lg"></div>
           </section>

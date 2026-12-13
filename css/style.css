@@ -188,3 +188,12 @@ textarea:focus-visible,
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* AOS: zonder JavaScript moet alle inhoud zichtbaar blijven */
+@media (scripting: none) {
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    pointer-events: auto !important;
+  }
+}

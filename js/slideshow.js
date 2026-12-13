@@ -1,5 +1,3 @@
-// Vorige en Volgende: schuif het vak precies één dia op.
-// Of het glijdt of springt, bepaalt de CSS (scroll-smooth en motion-reduce:scroll-auto).
 const vak = document.getElementById("slideshow");
 const richtingKnoppen = document.querySelectorAll("button[data-richting]");
 

@@ -1,4 +1,3 @@
-// Laadt de projecten uit data/projecten.json en zet ze met het <template> op de pagina.
 const lijst = document.getElementById("lijst");
 const melding = document.getElementById("melding");
 const sjabloon = document.getElementById("sjabloon");
@@ -11,8 +10,13 @@ async function laadProjecten() {
     }
     const projecten = await antwoord.json();
 
-    for (const project of projecten) {
+    for (const [nummer, project] of projecten.entries()) {
       const kaart = sjabloon.content.cloneNode(true);
+
+      // AOS-animatie: de kaarten verschijnen na elkaar
+      const artikel = kaart.querySelector("article");
+      artikel.dataset.aos = "fade-up";
+      artikel.dataset.aosDelay = String((nummer % 3) * 150);
 
       const afbeelding = kaart.querySelector('[data-veld="afbeelding"]');
       afbeelding.src = project.afbeelding;
@@ -30,6 +34,11 @@ async function laadProjecten() {
     }
 
     melding.textContent = projecten.length + " projecten.";
+
+    // Kaarten zijn pas na het laden toegevoegd: laat AOS ze opnieuw bekijken
+    if (typeof AOS !== "undefined") {
+      AOS.refreshHard();
+    }
   } catch (fout) {
     melding.textContent = "De projecten konden niet geladen worden. Probeer het later opnieuw.";
     console.error(fout);

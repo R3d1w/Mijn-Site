@@ -1,6 +1,4 @@
-// Contactformulier: verstuurt het bericht op de achtergrond naar Netlify Forms
-// en toont een melding op de pagina. Lukt JavaScript niet, dan verstuurt het
-// formulier gewoon en komt de bezoeker op bedankt.html uit.
+
 const formulier = document.querySelector('form[name="contact"]');
 const status = document.getElementById("formulier-status");
 

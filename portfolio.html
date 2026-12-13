@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio — Redwan Zemouri</title>
-    <meta name="description" content="De projecten van Redwan Zemouri: er wordt aan gewerkt en ze komen later online.">
+    <title>Portfolio | Redwan Zemouri</title>
+    <meta name="description" content="Een overzicht van mijn projecten voor de opleiding Systeem- en netwerkbeheer aan AP Hogeschool.">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
     <link rel="icon" href="images/icon.svg" type="image/svg+xml">
     <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -14,10 +15,24 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
     <script src="js/dark-mode.js" defer></script>
     <script src="js/menu.js" defer></script>
     <script src="js/script.js" defer></script>
     <script src="js/portfolio.js" defer></script>
+  
+    <link rel="canonical" href="https://redwan-zemouri.netlify.app/portfolio">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Redwan Zemouri | Portfolio">
+    <meta property="og:title" content="Portfolio | Redwan Zemouri">
+    <meta property="og:description" content="Een overzicht van mijn projecten voor de opleiding Systeem- en netwerkbeheer aan AP Hogeschool.">
+    <meta property="og:url" content="https://redwan-zemouri.netlify.app/portfolio">
+    <meta property="og:image" content="https://redwan-zemouri.netlify.app/images/delen-1200x630.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Redwan Zemouri - portfolio student systeem- en netwerkbeheer">
+    <meta name="twitter:card" content="summary_large_image">
   </head>
   <body class="bg-[#f0f5fa] text-[#0a1220] dark:bg-[#0a1220] dark:text-[#f0f5fa] print:bg-white print:text-black">
     <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-10 focus:rounded-lg focus:bg-[#f0f5fa] dark:focus:bg-[#0a1220] focus:px-3 focus:py-2">Ga naar de inhoud</a>
@@ -52,10 +67,21 @@
       </header>
       <div class="grid grid-cols-1 gap-8 py-8 lg:grid-cols-4">
         <main id="inhoud" class="flex flex-col gap-6 lg:col-span-3">
-          <h1 class="text-3xl font-bold tracking-tight md:text-4xl">Mijn portfolio</h1>
+          <h1 data-aos="fade-up" class="text-3xl font-bold tracking-tight md:text-4xl">Mijn portfolio</h1>
           <p class="max-w-2xl">Aan mijn projecten wordt gewerkt. Ze komen later online. Zodra een project klaar is, leg ik hier kort uit wat het doel was, welke technieken ik gebruikte en wat ik ervan heb geleerd.</p>
           <p id="melding" role="status" class="max-w-2xl">Even geduld…</p>
-          <div id="lijst" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+          <div id="lijst" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"></div> 
+          <noscript>
+            <p class="mt-4">JavaScript staat uit. Je kan de projecten ook rechtstreeks openen:</p>
+            <ul class="mt-2 list-disc pl-6">
+              <li><a href="mijn-portfoliowebsite.html">Mijn portfoliowebsite</a></li>
+              <li><a href="oefeningen-webtechnologie.html">Oefeningen webtechnologie</a></li>
+              <li><a href="ontwerp-en-wireframes.html">Ontwerp en wireframes</a></li>
+              <li><a href="toegankelijke-pagina.html">Toegankelijke pagina</a></li>
+              <li><a href="contactformulier.html">Contactformulier</a></li>
+              <li><a href="kleur-en-typografie.html">Kleur en typografie</a></li>
+            </ul>
+          </noscript>
         </main>
         <aside class="print:hidden grid grid-cols-1 content-start gap-4 sm:grid-cols-2 lg:grid-cols-1">
           <section class="rounded-lg border border-[#0a1220]/15 dark:border-white/15 bg-[#0a1220]/5 dark:bg-white/5 p-4">
