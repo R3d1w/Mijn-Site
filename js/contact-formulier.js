@@ -19,10 +19,10 @@ if (formulier && status) {
         throw new Error("Status " + antwoord.status);
       }
       formulier.reset();
-      status.textContent = "Bedankt! Je bericht is verzonden. Ik neem zo snel mogelijk contact met je op.";
+      status.textContent = "Bedankt! Je bericht is verstuurd. Ik antwoord je zo snel mogelijk.";
     } catch (fout) {
       status.textContent =
-        "Verzenden is niet gelukt. Probeer het later opnieuw of mail naar redwan.zemouri@student.ap.be.";
+        "Het versturen is mislukt. Probeer het later nog eens of mail naar redwan.zemouri@student.ap.be.";
     } finally {
       knop.disabled = false;
     }
