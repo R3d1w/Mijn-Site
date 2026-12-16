@@ -1,4 +1,3 @@
-
 const formulier = document.querySelector('form[name="contact"]');
 const status = document.getElementById("formulier-status");
 

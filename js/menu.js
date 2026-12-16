@@ -1,4 +1,3 @@
-
 const knop = document.getElementById("menu-knop");
 const menu = document.getElementById("hoofdmenu");
 const iconOpen = document.getElementById("icoon-open");

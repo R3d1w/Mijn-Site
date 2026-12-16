@@ -13,7 +13,6 @@ async function laadProjecten() {
     for (const [nummer, project] of projecten.entries()) {
       const kaart = sjabloon.content.cloneNode(true);
 
-      // kaarten na elkaar laten verschijnen
       const artikel = kaart.querySelector("article");
       artikel.dataset.aos = "fade-up";
       artikel.dataset.aosDelay = String((nummer % 3) * 150);
@@ -35,7 +34,6 @@ async function laadProjecten() {
 
     melding.textContent = projecten.length + " projecten.";
 
-    // de kaarten zijn pas net toegevoegd, dus AOS moet opnieuw kijken
     if (typeof AOS !== "undefined") {
       AOS.refreshHard();
     }

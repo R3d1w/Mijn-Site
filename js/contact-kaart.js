@@ -1,4 +1,3 @@
-
 const plek = [51.0833, 4.4333];
 
 const kaart = L.map("kaart").setView(plek, 13);
@@ -8,7 +7,6 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   attribution:
     '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers',
 }).addTo(kaart);
-
 
 const eigenIcoon = L.icon({
   iconUrl: "images/logo-marker.svg",

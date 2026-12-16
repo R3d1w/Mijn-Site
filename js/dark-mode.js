@@ -1,4 +1,3 @@
-
 const htmlElement = document.documentElement;
 const modusKnop = document.getElementById("modus-knop");
 
@@ -13,7 +12,6 @@ function bewaardeKeuze() {
 function zetModus(donker) {
   htmlElement.classList.toggle("dark", donker);
   if (modusKnop) {
-  
     modusKnop.setAttribute("aria-label", donker ? "Schakel naar lichte modus" : "Schakel naar donkere modus");
   }
 }
@@ -34,7 +32,6 @@ if (modusKnop) {
     try {
       localStorage.setItem("modus", donker ? "donker" : "licht");
     } catch (fout) {
-      
     }
   });
 }
